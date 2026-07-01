@@ -1,0 +1,6 @@
+{
+  "name": "L-CAR Showroom",
+  "description": "L-CAR Luxury Vehicles - Experience uncompromised power and surgical precision in our high-end automotive showroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
